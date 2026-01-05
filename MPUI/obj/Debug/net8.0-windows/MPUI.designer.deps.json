@@ -1,0 +1,28 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "DtmfDetection/1.2.2": {
+        "runtime": {
+          "lib/netstandard2.1/DtmfDetection.dll": {
+            "assemblyVersion": "1.2.2.0",
+            "fileVersion": "1.2.2.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DtmfDetection/1.2.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-odS+iRE5UtCMUbFxF/yLAJwwA4daEBl9k7tADcUmgwuT5JWz9qczFj/BOee8OHLbASq114jCUQbukYmPn4L0qA==",
+      "path": "dtmfdetection/1.2.2",
+      "hashPath": "dtmfdetection.1.2.2.nupkg.sha512"
+    }
+  }
+}

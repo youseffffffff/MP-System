@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Buyers\ctrlAddNewOrEditBuyer.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Buyers\frmAddNewOrEditBuyer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Products\Controls\ctrlShortcutProductDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Orders\frmShowAllOrders.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Login\Controls\ctrlLogin.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Orders\ctrlShortOrderDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Pyments\frmPayment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Sellers\ctrlAddNewOrEditProduct.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Sellers\frmAddNewOrEditProduct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Settings\frmFormFormat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Login\frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Main\frmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Orders\ctrlModifyProductItem.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Orders\frmProductsBasket.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Products\Controls\ctrlRating.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Orders\frmOrderProduct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Products\Controls\ctrlSelectQuantityAndTotalprice.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Products\frmReviewProduct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Products\Controls\ctrlProductDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Products\frmProductDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Products\frmShowAllProducts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Sellers\ctrlSellerDetails.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Sellers\frmSellerDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,36 @@
+C:\MP System\MP Project\bin\Debug\net8.0\appsettings.Development.json
+C:\MP System\MP Project\bin\Debug\net8.0\appsettings.json
+C:\MP System\MP Project\bin\Debug\net8.0\MP Project.staticwebassets.endpoints.json
+C:\MP System\MP Project\bin\Debug\net8.0\MP Project.exe
+C:\MP System\MP Project\bin\Debug\net8.0\MP Project.deps.json
+C:\MP System\MP Project\bin\Debug\net8.0\MP Project.runtimeconfig.json
+C:\MP System\MP Project\bin\Debug\net8.0\MP Project.dll
+C:\MP System\MP Project\bin\Debug\net8.0\MP Project.pdb
+C:\MP System\MP Project\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\MP System\MP Project\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\MP System\MP Project\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\MP System\MP Project\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\MP System\MP Project\obj\Debug\net8.0\MP Project.csproj.AssemblyReference.cache
+C:\MP System\MP Project\obj\Debug\net8.0\MP Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\MP System\MP Project\obj\Debug\net8.0\MP Project.AssemblyInfoInputs.cache
+C:\MP System\MP Project\obj\Debug\net8.0\MP Project.AssemblyInfo.cs
+C:\MP System\MP Project\obj\Debug\net8.0\MP Project.csproj.CoreCompileInputs.cache
+C:\MP System\MP Project\obj\Debug\net8.0\MP Project.MvcApplicationPartsAssemblyInfo.cs
+C:\MP System\MP Project\obj\Debug\net8.0\MP Project.MvcApplicationPartsAssemblyInfo.cache
+C:\MP System\MP Project\obj\Debug\net8.0\scopedcss\bundle\MP Project.styles.css
+C:\MP System\MP Project\obj\Debug\net8.0\staticwebassets.build.json
+C:\MP System\MP Project\obj\Debug\net8.0\staticwebassets.development.json
+C:\MP System\MP Project\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\MP System\MP Project\obj\Debug\net8.0\staticwebassets\msbuild.MP Project.Microsoft.AspNetCore.StaticWebAssets.props
+C:\MP System\MP Project\obj\Debug\net8.0\staticwebassets\msbuild.MP Project.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\MP System\MP Project\obj\Debug\net8.0\staticwebassets\msbuild.build.MP Project.props
+C:\MP System\MP Project\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.MP Project.props
+C:\MP System\MP Project\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.MP Project.props
+C:\MP System\MP Project\obj\Debug\net8.0\staticwebassets.pack.json
+C:\MP System\MP Project\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\MP System\MP Project\obj\Debug\net8.0\MP Project.csproj.Up2Date
+C:\MP System\MP Project\obj\Debug\net8.0\MP Project.dll
+C:\MP System\MP Project\obj\Debug\net8.0\refint\MP Project.dll
+C:\MP System\MP Project\obj\Debug\net8.0\MP Project.pdb
+C:\MP System\MP Project\obj\Debug\net8.0\MP Project.genruntimeconfig.cache
+C:\MP System\MP Project\obj\Debug\net8.0\ref\MP Project.dll

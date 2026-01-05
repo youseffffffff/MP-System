@@ -1,0 +1,501 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\MP System\\MPUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|C:\\MP System\\MPUI\\sellers\\ctrlsellerdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:sellers\\ctrlsellerdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|c:\\mp system\\mpui\\orders\\frmorderproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:orders\\frmorderproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|C:\\MP System\\MPUI\\orders\\frmorderproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:orders\\frmorderproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|c:\\mp system\\mpui\\orders\\ctrlmodifyproductitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:orders\\ctrlmodifyproductitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|c:\\mp system\\mpui\\orders\\frmproductsbasket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:orders\\frmproductsbasket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|C:\\MP System\\MPUI\\orders\\ctrlmodifyproductitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:orders\\ctrlmodifyproductitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|C:\\MP System\\MPUI\\products\\controls\\ctrlproductdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:products\\controls\\ctrlproductdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|c:\\mp system\\mpui\\pyments\\frmpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:pyments\\frmpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|C:\\MP System\\MPUI\\products\\controls\\ctrlshortcutproductdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:products\\controls\\ctrlshortcutproductdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|C:\\MP System\\MPUI\\orders\\ctrlshortorderdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:orders\\ctrlshortorderdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|C:\\MP System\\MPUI\\products\\controls\\ctrlselectquantityandtotalprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:products\\controls\\ctrlselectquantityandtotalprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|C:\\MP System\\MPUI\\orders\\frmproductsbasket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:orders\\frmproductsbasket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|c:\\mp system\\mpui\\products\\controls\\ctrlshortcutproductdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:products\\controls\\ctrlshortcutproductdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|c:\\mp system\\mpui\\login\\controls\\ctrllogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:login\\controls\\ctrllogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|C:\\MP System\\MPUI\\login\\controls\\ctrllogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:login\\controls\\ctrllogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|C:\\MP System\\MPUI\\buyers\\ctrladdneworeditbuyer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:buyers\\ctrladdneworeditbuyer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|c:\\mp system\\mpui\\login\\clscurrentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:login\\clscurrentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|c:\\mp system\\mpui\\products\\controls\\ctrlshortcutproductdetails.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:products\\controls\\ctrlshortcutproductdetails.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|c:\\mp system\\mpui\\buyers\\ctrladdneworeditbuyer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:buyers\\ctrladdneworeditbuyer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|C:\\MP System\\MPUI\\sellers\\frmsellerdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:sellers\\frmsellerdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|c:\\mp system\\mpui\\sellers\\ctrladdneworeditproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:sellers\\ctrladdneworeditproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|c:\\mp system\\mpui\\sellers\\frmaddneworeditproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:sellers\\frmaddneworeditproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|c:\\mp system\\mpui\\dtos\\clsimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:dtos\\clsimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|C:\\MP System\\MPUI\\sellers\\frmaddneworeditproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:sellers\\frmaddneworeditproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|C:\\MP System\\MPUI\\sellers\\ctrladdneworeditproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:sellers\\ctrladdneworeditproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|c:\\mp system\\mpui\\sellers\\frmsellerdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:sellers\\frmsellerdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|c:\\mp system\\mpui\\orders\\ctrlshortorderdetails.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:orders\\ctrlshortorderdetails.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|c:\\mp system\\mpui\\orders\\ctrlshortorderdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:orders\\ctrlshortorderdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|C:\\MP System\\MPUI\\orders\\frmshowallorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D3097F1D-7441-418D-B784-2AF722C1C2E0}|MPUI.csproj|solutionrelative:orders\\frmshowallorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmProductsBasket.cs [Design]",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Orders\\frmProductsBasket.cs",
+              "RelativeDocumentMoniker": "Orders\\frmProductsBasket.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Orders\\frmProductsBasket.cs [Design]",
+              "RelativeToolTip": "Orders\\frmProductsBasket.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T01:39:35.503Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmPayment.cs",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Pyments\\frmPayment.cs",
+              "RelativeDocumentMoniker": "Pyments\\frmPayment.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Pyments\\frmPayment.cs",
+              "RelativeToolTip": "Pyments\\frmPayment.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAASwCEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T01:33:03.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmProductsBasket.cs",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Orders\\frmProductsBasket.cs",
+              "RelativeDocumentMoniker": "Orders\\frmProductsBasket.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Orders\\frmProductsBasket.cs",
+              "RelativeToolTip": "Orders\\frmProductsBasket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAvwDQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T01:54:29.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmOrderProduct.cs",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Orders\\frmOrderProduct.cs",
+              "RelativeDocumentMoniker": "Orders\\frmOrderProduct.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Orders\\frmOrderProduct.cs",
+              "RelativeToolTip": "Orders\\frmOrderProduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:46:43.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ctrlProductDetails.cs [Design]",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Products\\Controls\\ctrlProductDetails.cs",
+              "RelativeDocumentMoniker": "Products\\Controls\\ctrlProductDetails.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Products\\Controls\\ctrlProductDetails.cs [Design]",
+              "RelativeToolTip": "Products\\Controls\\ctrlProductDetails.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:53:16.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmOrderProduct.cs [Design]",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Orders\\frmOrderProduct.cs",
+              "RelativeDocumentMoniker": "Orders\\frmOrderProduct.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Orders\\frmOrderProduct.cs [Design]",
+              "RelativeToolTip": "Orders\\frmOrderProduct.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T01:54:14.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ctrlSellerDetails.cs [Design]",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Sellers\\ctrlSellerDetails.cs",
+              "RelativeDocumentMoniker": "Sellers\\ctrlSellerDetails.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Sellers\\ctrlSellerDetails.cs [Design]",
+              "RelativeToolTip": "Sellers\\ctrlSellerDetails.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:10:42.022Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ctrlModifyProductItem.cs",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Orders\\ctrlModifyProductItem.cs",
+              "RelativeDocumentMoniker": "Orders\\ctrlModifyProductItem.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Orders\\ctrlModifyProductItem.cs",
+              "RelativeToolTip": "Orders\\ctrlModifyProductItem.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAswHUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T03:52:10.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ctrlModifyProductItem.cs [Design]",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Orders\\ctrlModifyProductItem.cs",
+              "RelativeDocumentMoniker": "Orders\\ctrlModifyProductItem.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Orders\\ctrlModifyProductItem.cs [Design]",
+              "RelativeToolTip": "Orders\\ctrlModifyProductItem.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T03:51:55.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ctrlShortcutProductDetails.cs [Design]",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Products\\Controls\\ctrlShortcutProductDetails.cs",
+              "RelativeDocumentMoniker": "Products\\Controls\\ctrlShortcutProductDetails.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Products\\Controls\\ctrlShortcutProductDetails.cs [Design]",
+              "RelativeToolTip": "Products\\Controls\\ctrlShortcutProductDetails.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:48:43.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ctrlShortOrderDetails.cs [Design]",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Orders\\ctrlShortOrderDetails.cs",
+              "RelativeDocumentMoniker": "Orders\\ctrlShortOrderDetails.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Orders\\ctrlShortOrderDetails.cs [Design]",
+              "RelativeToolTip": "Orders\\ctrlShortOrderDetails.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:00:43.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ctrlSelectQuantityAndTotalprice.cs [Design]",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Products\\Controls\\ctrlSelectQuantityAndTotalprice.cs",
+              "RelativeDocumentMoniker": "Products\\Controls\\ctrlSelectQuantityAndTotalprice.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Products\\Controls\\ctrlSelectQuantityAndTotalprice.cs [Design]",
+              "RelativeToolTip": "Products\\Controls\\ctrlSelectQuantityAndTotalprice.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T03:56:06.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ctrlShortcutProductDetails.cs",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Products\\Controls\\ctrlShortcutProductDetails.cs",
+              "RelativeDocumentMoniker": "Products\\Controls\\ctrlShortcutProductDetails.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Products\\Controls\\ctrlShortcutProductDetails.cs",
+              "RelativeToolTip": "Products\\Controls\\ctrlShortcutProductDetails.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAowKoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:49:33.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ctrlShortcutProductDetails.Designer.cs",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Products\\Controls\\ctrlShortcutProductDetails.Designer.cs",
+              "RelativeDocumentMoniker": "Products\\Controls\\ctrlShortcutProductDetails.Designer.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Products\\Controls\\ctrlShortcutProductDetails.Designer.cs",
+              "RelativeToolTip": "Products\\Controls\\ctrlShortcutProductDetails.Designer.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAIAwwIEAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:52:08.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ctrlLogin.cs",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Login\\Controls\\ctrlLogin.cs",
+              "RelativeDocumentMoniker": "Login\\Controls\\ctrlLogin.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Login\\Controls\\ctrlLogin.cs",
+              "RelativeToolTip": "Login\\Controls\\ctrlLogin.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAwwIIAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:54:32.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "clsCurrentUser.cs",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Login\\clsCurrentUser.cs",
+              "RelativeDocumentMoniker": "Login\\clsCurrentUser.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Login\\clsCurrentUser.cs",
+              "RelativeToolTip": "Login\\clsCurrentUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:53:57.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ctrlLogin.cs [Design]",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Login\\Controls\\ctrlLogin.cs",
+              "RelativeDocumentMoniker": "Login\\Controls\\ctrlLogin.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Login\\Controls\\ctrlLogin.cs [Design]",
+              "RelativeToolTip": "Login\\Controls\\ctrlLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:54:30.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ctrlAddNewOrEditBuyer.cs [Design]",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Buyers\\ctrlAddNewOrEditBuyer.cs",
+              "RelativeDocumentMoniker": "Buyers\\ctrlAddNewOrEditBuyer.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Buyers\\ctrlAddNewOrEditBuyer.cs [Design]",
+              "RelativeToolTip": "Buyers\\ctrlAddNewOrEditBuyer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:51:24.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ctrlAddNewOrEditBuyer.cs",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Buyers\\ctrlAddNewOrEditBuyer.cs",
+              "RelativeDocumentMoniker": "Buyers\\ctrlAddNewOrEditBuyer.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Buyers\\ctrlAddNewOrEditBuyer.cs",
+              "RelativeToolTip": "Buyers\\ctrlAddNewOrEditBuyer.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAkwHIAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:51:26.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ctrlAddNewOrEditProduct.cs",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Sellers\\ctrlAddNewOrEditProduct.cs",
+              "RelativeDocumentMoniker": "Sellers\\ctrlAddNewOrEditProduct.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Sellers\\ctrlAddNewOrEditProduct.cs",
+              "RelativeToolTip": "Sellers\\ctrlAddNewOrEditProduct.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAADwv2kAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:13:22.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "frmSellerDetails.cs [Design]",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Sellers\\frmSellerDetails.cs",
+              "RelativeDocumentMoniker": "Sellers\\frmSellerDetails.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Sellers\\frmSellerDetails.cs [Design]",
+              "RelativeToolTip": "Sellers\\frmSellerDetails.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:10:39.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "frmAddNewOrEditProduct.cs",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Sellers\\frmAddNewOrEditProduct.cs",
+              "RelativeDocumentMoniker": "Sellers\\frmAddNewOrEditProduct.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Sellers\\frmAddNewOrEditProduct.cs",
+              "RelativeToolTip": "Sellers\\frmAddNewOrEditProduct.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:19:13.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "clsImage.cs",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\DTOs\\clsImage.cs",
+              "RelativeDocumentMoniker": "DTOs\\clsImage.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\DTOs\\clsImage.cs",
+              "RelativeToolTip": "DTOs\\clsImage.cs",
+              "ViewState": "AgIAANUAAAAAAAAAAAAkwBoBAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T01:34:57.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "frmAddNewOrEditProduct.cs [Design]",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Sellers\\frmAddNewOrEditProduct.cs",
+              "RelativeDocumentMoniker": "Sellers\\frmAddNewOrEditProduct.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Sellers\\frmAddNewOrEditProduct.cs [Design]",
+              "RelativeToolTip": "Sellers\\frmAddNewOrEditProduct.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:10:23.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ctrlAddNewOrEditProduct.cs [Design]",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Sellers\\ctrlAddNewOrEditProduct.cs",
+              "RelativeDocumentMoniker": "Sellers\\ctrlAddNewOrEditProduct.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Sellers\\ctrlAddNewOrEditProduct.cs [Design]",
+              "RelativeToolTip": "Sellers\\ctrlAddNewOrEditProduct.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:10:27.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "frmSellerDetails.cs",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Sellers\\frmSellerDetails.cs",
+              "RelativeDocumentMoniker": "Sellers\\frmSellerDetails.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Sellers\\frmSellerDetails.cs",
+              "RelativeToolTip": "Sellers\\frmSellerDetails.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:11:10.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ctrlShortOrderDetails.Designer.cs",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Orders\\ctrlShortOrderDetails.Designer.cs",
+              "RelativeDocumentMoniker": "Orders\\ctrlShortOrderDetails.Designer.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Orders\\ctrlShortOrderDetails.Designer.cs",
+              "RelativeToolTip": "Orders\\ctrlShortOrderDetails.Designer.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAIwB8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:08:29.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ctrlShortOrderDetails.cs",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Orders\\ctrlShortOrderDetails.cs",
+              "RelativeDocumentMoniker": "Orders\\ctrlShortOrderDetails.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Orders\\ctrlShortOrderDetails.cs",
+              "RelativeToolTip": "Orders\\ctrlShortOrderDetails.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowBgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:00:47.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "frmShowAllOrders.cs [Design]",
+              "DocumentMoniker": "C:\\MP System\\MPUI\\Orders\\frmShowAllOrders.cs",
+              "RelativeDocumentMoniker": "Orders\\frmShowAllOrders.cs",
+              "ToolTip": "C:\\MP System\\MPUI\\Orders\\frmShowAllOrders.cs [Design]",
+              "RelativeToolTip": "Orders\\frmShowAllOrders.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:00:36.37Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+C:\MP System\MPBusiness\bin\Debug\net8.0\MPBusiness.deps.json
+C:\MP System\MPBusiness\bin\Debug\net8.0\MPBusiness.dll
+C:\MP System\MPBusiness\bin\Debug\net8.0\MPBusiness.pdb
+C:\MP System\MPBusiness\bin\Debug\net8.0\MPDataAccess.dll
+C:\MP System\MPBusiness\bin\Debug\net8.0\MPDataAccess.pdb
+C:\MP System\MPBusiness\obj\Debug\net8.0\MPBusiness.csproj.AssemblyReference.cache
+C:\MP System\MPBusiness\obj\Debug\net8.0\MPBusiness.GeneratedMSBuildEditorConfig.editorconfig
+C:\MP System\MPBusiness\obj\Debug\net8.0\MPBusiness.AssemblyInfoInputs.cache
+C:\MP System\MPBusiness\obj\Debug\net8.0\MPBusiness.AssemblyInfo.cs
+C:\MP System\MPBusiness\obj\Debug\net8.0\MPBusiness.csproj.CoreCompileInputs.cache
+C:\MP System\MPBusiness\obj\Debug\net8.0\MPBusiness.csproj.Up2Date
+C:\MP System\MPBusiness\obj\Debug\net8.0\MPBusiness.dll
+C:\MP System\MPBusiness\obj\Debug\net8.0\refint\MPBusiness.dll
+C:\MP System\MPBusiness\obj\Debug\net8.0\MPBusiness.pdb
+C:\MP System\MPBusiness\obj\Debug\net8.0\ref\MPBusiness.dll

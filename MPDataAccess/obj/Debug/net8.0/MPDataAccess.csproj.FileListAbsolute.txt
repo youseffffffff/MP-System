@@ -1,0 +1,12 @@
+C:\MP System\MPDataAccess\bin\Debug\net8.0\MPDataAccess.deps.json
+C:\MP System\MPDataAccess\bin\Debug\net8.0\MPDataAccess.dll
+C:\MP System\MPDataAccess\bin\Debug\net8.0\MPDataAccess.pdb
+C:\MP System\MPDataAccess\obj\Debug\net8.0\MPDataAccess.csproj.AssemblyReference.cache
+C:\MP System\MPDataAccess\obj\Debug\net8.0\MPDataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\MP System\MPDataAccess\obj\Debug\net8.0\MPDataAccess.AssemblyInfoInputs.cache
+C:\MP System\MPDataAccess\obj\Debug\net8.0\MPDataAccess.AssemblyInfo.cs
+C:\MP System\MPDataAccess\obj\Debug\net8.0\MPDataAccess.csproj.CoreCompileInputs.cache
+C:\MP System\MPDataAccess\obj\Debug\net8.0\MPDataAccess.dll
+C:\MP System\MPDataAccess\obj\Debug\net8.0\refint\MPDataAccess.dll
+C:\MP System\MPDataAccess\obj\Debug\net8.0\MPDataAccess.pdb
+C:\MP System\MPDataAccess\obj\Debug\net8.0\ref\MPDataAccess.dll
